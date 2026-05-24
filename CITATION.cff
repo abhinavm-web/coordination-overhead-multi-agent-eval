@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or dataset, please cite this empirical evaluation package."
+title: "Coordination Overhead and Governance Readiness in Distributed LLM Multi-Agent Systems: Empirical Evaluation Dataset and Code"
+authors:
+  - family-names: "Mahajan"
+    given-names: "Abhinav"
+date-released: "2026-05-24"
+version: "1.0.0"
+repository-code: "TBD"
+url: "TBD"
+keywords:
+  - LLM agents
+  - multi-agent systems
+  - coordination overhead
+  - governance readiness
+  - empirical evaluation
+  - AI observability
+license: "MIT"

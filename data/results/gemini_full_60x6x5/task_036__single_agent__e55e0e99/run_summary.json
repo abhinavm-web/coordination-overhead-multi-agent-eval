@@ -1,0 +1,12 @@
+{
+  "run_id": "task_036__single_agent__e55e0e99",
+  "task_id": "task_036",
+  "architecture_condition": "single_agent",
+  "output": {
+    "capital": "Canberra",
+    "explanation": "The capital of Australia was looked up using the countries table and found to be Canberra."
+  },
+  "error": null,
+  "error_type": null,
+  "model_provider": "gemini"
+}

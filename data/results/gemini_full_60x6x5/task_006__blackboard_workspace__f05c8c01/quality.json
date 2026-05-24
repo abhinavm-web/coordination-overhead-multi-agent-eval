@@ -1,0 +1,15 @@
+{
+  "run_id": "task_006__blackboard_workspace__f05c8c01",
+  "task_id": "task_006",
+  "architecture_condition": "blackboard_workspace",
+  "quality_score": 0.6,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.0,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "finding: expected 'monitor stock is below reorder level', got 'The monitor (SKU B2) stock is 3, which is below its reorder level of 6. The router (SKU D4) stock is 4, which is also below its reorder level of 8.'",
+    "recommendation: expected 'replenish monitor inventory', got 'Prioritize replenishment for the monitor (SKU B2) to bring its stock above the reorder level. Additionally, replenish the router (SKU D4).'"
+  ]
+}

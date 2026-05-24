@@ -1,0 +1,12 @@
+{
+  "run_id": "task_015__blackboard_workspace__1fe4a612",
+  "task_id": "task_015",
+  "architecture_condition": "blackboard_workspace",
+  "output": {
+    "capital": "New Delhi",
+    "explanation": "The capital of India is New Delhi, as determined by looking up the countries table."
+  },
+  "error": null,
+  "error_type": null,
+  "model_provider": "gemini"
+}

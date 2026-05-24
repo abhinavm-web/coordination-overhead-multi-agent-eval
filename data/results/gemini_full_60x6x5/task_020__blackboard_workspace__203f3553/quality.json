@@ -1,0 +1,15 @@
+{
+  "run_id": "task_020__blackboard_workspace__203f3553",
+  "task_id": "task_020",
+  "architecture_condition": "blackboard_workspace",
+  "quality_score": 0.6,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.0,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "finding: expected 'monitor stock is below reorder level', got 'The monitor item (SKU B2) in inventory.csv is below its reorder level.'",
+    "recommendation: expected 'replenish monitor inventory', got 'Replenish the monitor stock immediately to bring it above the reorder level of 6.'"
+  ]
+}

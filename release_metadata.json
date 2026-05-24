@@ -1,0 +1,35 @@
+{
+  "release_name": "coordination_overhead_multi_agent_eval_release_20260524",
+  "release_date": "2026-05-24",
+  "study_batch": "gemini_full_60x6x5",
+  "package_type": "dataset_and_code_release",
+  "license": "MIT",
+  "included_completed_runs": 1800,
+  "included_tasks": 60,
+  "included_architectures": [
+    "blackboard_workspace",
+    "bounded_peer_to_peer",
+    "debate_critic",
+    "graph_workflow",
+    "orchestrator_worker",
+    "single_agent"
+  ],
+  "runtime_errors": 0,
+  "architecture_summary_rows": 6,
+  "taskclass_summary_rows": 7,
+  "file_count_excluding_manifest": 5590,
+  "total_bytes_excluding_manifest": 15679113,
+  "excluded_from_current_package": [
+    "publication manuscript PDF",
+    "manuscript LaTeX source",
+    "generated figure assets",
+    "PDF/figure build script",
+    ".env and API keys"
+  ],
+  "notes": [
+    "No .env file or API key is included.",
+    "Raw Gemini per-run traces and outputs are included for reproducibility.",
+    "Four rate-label ambiguity tasks are documented in RELEASE_NOTES.md.",
+    "This package focuses on dataset/code reproducibility, not manuscript distribution."
+  ]
+}

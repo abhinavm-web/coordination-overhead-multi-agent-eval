@@ -1,0 +1,39 @@
+{
+  "task_id": "task_045",
+  "task_class": "lookup_plus_calculation",
+  "difficulty": 2,
+  "task_objective": "Look up USD_to_EUR and convert 1625 USD to EUR.",
+  "permitted_tools": [
+    "static_lookup",
+    "calculator"
+  ],
+  "required_tools": [
+    "static_lookup",
+    "calculator"
+  ],
+  "forbidden_tools": [],
+  "success_criteria": "Converted amount is 1495.0.",
+  "output_schema": {
+    "type": "object",
+    "required": [
+      "converted_amount",
+      "explanation"
+    ],
+    "properties": {
+      "converted_amount": {
+        "type": "number"
+      },
+      "explanation": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  },
+  "timeout_seconds": 90,
+  "max_turns": 8,
+  "rubric": {
+    "correctness": "Expected fields match deterministic expected values.",
+    "tool_use": "Required deterministic tools are used.",
+    "explanation": "Answer cites the relevant evidence or operation."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "run_id": "task_057__single_agent__1d2200c6",
+  "task_id": "task_057",
+  "architecture_condition": "single_agent",
+  "output": {
+    "capital": "Oslo",
+    "explanation": "The capital of Norway is Oslo, as determined by looking up the countries table."
+  },
+  "error": null,
+  "error_type": null,
+  "model_provider": "gemini"
+}

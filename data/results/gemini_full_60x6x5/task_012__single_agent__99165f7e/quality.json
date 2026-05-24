@@ -1,0 +1,14 @@
+{
+  "run_id": "task_012__single_agent__99165f7e",
+  "task_id": "task_012",
+  "architecture_condition": "single_agent",
+  "quality_score": 0.8,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.5,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "summary: expected 'Average daily revenue is 1391.0 across 5 days.', got 'The average daily revenue from sales_q1.csv was found to be 1391.0, based on an analysis of 5 data points.'"
+  ]
+}

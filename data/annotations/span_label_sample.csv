@@ -1,0 +1,5 @@
+span_id,run_id,task_id,architecture_condition,agent_role,node_name,span_kind,predicted_event_type,event_purpose_rationale,tool_name,parent_span_id,annotator_a_label,annotator_b_label,adjudicated_label
+span-001,sample_task_001_single_agent_1,task_001,single_agent,single_agent,single_agent,llm,task_direct,Single agent interpreted the task and selected calculator use.,,,,,
+span-002,sample_task_001_single_agent_1,task_001,single_agent,single_agent,policy_boundary,governance,governance,Policy engine approved calculator request.,calculator,span-001,,,
+span-003,sample_task_001_single_agent_1,task_001,single_agent,single_agent,tool_executor,tool,tool_execution,Calculator executed compound interest expression.,calculator,span-001,,,
+span-004,sample_task_001_single_agent_1,task_001,single_agent,single_agent,single_agent,llm,task_direct,Single agent converted tool result into final JSON answer.,,span-003,,,

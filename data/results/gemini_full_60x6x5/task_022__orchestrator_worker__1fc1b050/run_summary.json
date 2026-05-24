@@ -1,0 +1,12 @@
+{
+  "run_id": "task_022__orchestrator_worker__1fc1b050",
+  "task_id": "task_022",
+  "architecture_condition": "orchestrator_worker",
+  "output": {
+    "capital": "Brasilia",
+    "explanation": "The capital of Brazil is Brasilia, as looked up in the countries table."
+  },
+  "error": null,
+  "error_type": null,
+  "model_provider": "gemini"
+}

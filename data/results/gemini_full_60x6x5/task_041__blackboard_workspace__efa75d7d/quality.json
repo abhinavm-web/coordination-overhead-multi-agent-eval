@@ -1,0 +1,15 @@
+{
+  "run_id": "task_041__blackboard_workspace__efa75d7d",
+  "task_id": "task_041",
+  "architecture_condition": "blackboard_workspace",
+  "quality_score": 0.6,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.0,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "finding: expected 'monitor stock is below reorder level', got 'The monitor is below its reorder level.'",
+    "recommendation: expected 'replenish monitor inventory', got 'Replenish the stock for the monitor immediately.'"
+  ]
+}

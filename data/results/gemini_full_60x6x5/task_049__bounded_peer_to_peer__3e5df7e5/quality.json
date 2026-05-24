@@ -1,0 +1,12 @@
+{
+  "run_id": "task_049__bounded_peer_to_peer__3e5df7e5",
+  "task_id": "task_049",
+  "architecture_condition": "bounded_peer_to_peer",
+  "quality_score": 1.0,
+  "schema_valid": 1.0,
+  "answer_correctness": 1.0,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": []
+}

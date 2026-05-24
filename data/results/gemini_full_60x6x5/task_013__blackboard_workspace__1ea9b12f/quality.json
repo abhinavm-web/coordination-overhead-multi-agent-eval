@@ -1,0 +1,15 @@
+{
+  "run_id": "task_013__blackboard_workspace__1ea9b12f",
+  "task_id": "task_013",
+  "architecture_condition": "blackboard_workspace",
+  "quality_score": 0.6,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.0,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "finding: expected 'monitor stock is below reorder level', got 'Based on the `inventory.csv` data, the monitor (SKU B2) is a high-priority replenishment finding as its current stock of 3 units is below its reorder level of 6 units.'",
+    "recommendation: expected 'replenish monitor inventory', got 'Replenish the monitor stock to at least its reorder level of 6 units to ensure adequate inventory levels and prevent service disruptions.'"
+  ]
+}

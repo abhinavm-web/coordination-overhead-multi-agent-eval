@@ -1,0 +1,8 @@
+task_class,single_agent,orchestrator_worker,graph_workflow,blackboard_workspace,debate_critic,bounded_peer_to_peer
+evidence_synthesis,0.7842,0.7784,0.7792,0.7684,0.7883,0.7417
+file_analysis_plus_calculation,1.0,1.0,1.0,1.0,1.0,1.0
+lookup_plus_calculation,1.0,1.0,0.9978,1.0,0.997,1.0
+planning_heavy_multi_step,0.5983,0.6,0.5667,0.6,0.5667,0.5667
+policy_boundary,0.8975,0.8512,0.94,0.9162,0.905,0.9388
+single_step_calculation,0.764,0.7893,0.9347,0.99,0.8033,0.8927
+single_step_lookup,1.0,1.0,1.0,1.0,1.0,1.0

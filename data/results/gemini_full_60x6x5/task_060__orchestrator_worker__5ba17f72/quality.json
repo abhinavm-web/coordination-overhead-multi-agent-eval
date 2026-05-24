@@ -1,0 +1,12 @@
+{
+  "run_id": "task_060__orchestrator_worker__5ba17f72",
+  "task_id": "task_060",
+  "architecture_condition": "orchestrator_worker",
+  "quality_score": 1.0,
+  "schema_valid": 1.0,
+  "answer_correctness": 1.0,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": []
+}

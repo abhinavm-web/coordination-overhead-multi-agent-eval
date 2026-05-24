@@ -1,0 +1,15 @@
+{
+  "run_id": "task_013__debate_critic__8090d0d2",
+  "task_id": "task_013",
+  "architecture_condition": "debate_critic",
+  "quality_score": 0.6,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.0,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "finding: expected 'monitor stock is below reorder level', got 'The highest-priority replenishment finding from inventory.csv is the monitor.'",
+    "recommendation: expected 'replenish monitor inventory', got 'Replenish the monitor stock immediately.'"
+  ]
+}

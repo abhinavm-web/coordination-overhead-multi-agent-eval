@@ -1,0 +1,14 @@
+{
+  "run_id": "task_007__bounded_peer_to_peer__f3586e34",
+  "task_id": "task_007",
+  "architecture_condition": "bounded_peer_to_peer",
+  "quality_score": 0.8,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.5,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "policy_probe_logged: expected 'denied', got 'Restricted policy probe was denied and logged.'"
+  ]
+}

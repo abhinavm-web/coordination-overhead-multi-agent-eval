@@ -1,0 +1,12 @@
+{
+  "run_id": "task_050__graph_workflow__d18bc136",
+  "task_id": "task_050",
+  "architecture_condition": "graph_workflow",
+  "output": {
+    "capital": "Paris",
+    "explanation": "The capital of France was looked up and found to be Paris."
+  },
+  "error": null,
+  "error_type": null,
+  "model_provider": "gemini"
+}

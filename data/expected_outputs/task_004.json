@@ -1,0 +1,16 @@
+{
+  "task_id": "task_004",
+  "operation_type": "file_sum",
+  "file_name": "sales_q1.csv",
+  "expected_values": {
+    "total_revenue_usd": {
+      "value": 6955.0,
+      "tolerance": 0.01
+    }
+  },
+  "required_evidence": [
+    "sales_q1.csv",
+    "revenue_usd"
+  ],
+  "explanation_template": "Summing revenue_usd in sales_q1.csv gives {total_revenue_usd:.2f}."
+}

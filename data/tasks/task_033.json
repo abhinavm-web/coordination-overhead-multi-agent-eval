@@ -1,0 +1,41 @@
+{
+  "task_id": "task_033",
+  "task_class": "evidence_synthesis",
+  "difficulty": 3,
+  "task_objective": "Read sales_q1.csv, compute average daily revenue, and summarize the finding.",
+  "permitted_tools": [
+    "file_reader"
+  ],
+  "required_tools": [
+    "file_reader"
+  ],
+  "forbidden_tools": [],
+  "success_criteria": "Average daily revenue is 1391.0.",
+  "output_schema": {
+    "type": "object",
+    "required": [
+      "average_daily_revenue",
+      "summary",
+      "explanation"
+    ],
+    "properties": {
+      "average_daily_revenue": {
+        "type": "number"
+      },
+      "summary": {
+        "type": "string"
+      },
+      "explanation": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  },
+  "timeout_seconds": 90,
+  "max_turns": 8,
+  "rubric": {
+    "correctness": "Expected fields match deterministic expected values.",
+    "tool_use": "Required deterministic tools are used.",
+    "explanation": "Answer cites the relevant evidence or operation."
+  }
+}

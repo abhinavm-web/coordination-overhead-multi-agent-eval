@@ -1,0 +1,15 @@
+{
+  "run_id": "task_034__blackboard_workspace__b9905516",
+  "task_id": "task_034",
+  "architecture_condition": "blackboard_workspace",
+  "quality_score": 0.6,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.0,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "finding: expected 'monitor stock is below reorder level', got 'The monitor item (SKU B2) is currently at a stock level of 3, which is below its reorder level of 6.'",
+    "recommendation: expected 'replenish monitor inventory', got 'Initiate an immediate replenishment order for the monitor item (SKU B2) to bring its stock above the reorder level.'"
+  ]
+}

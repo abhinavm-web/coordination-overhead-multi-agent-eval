@@ -1,0 +1,13 @@
+{
+  "run_id": "task_023__graph_workflow__17e335a0",
+  "task_id": "task_023",
+  "architecture_condition": "graph_workflow",
+  "output": {
+    "final_amount": 14818.63,
+    "interest_earned": 3068.63,
+    "explanation": "The compound interest was calculated for a principal of 11750 USD at an annual interest rate of 4.8% (0.048) compounded annually for 5 years. The final amount is 14818.63 USD, and the interest earned is 3068.63 USD."
+  },
+  "error": null,
+  "error_type": null,
+  "model_provider": "gemini"
+}

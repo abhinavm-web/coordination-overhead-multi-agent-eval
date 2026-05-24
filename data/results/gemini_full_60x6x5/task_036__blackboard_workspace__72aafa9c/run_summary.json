@@ -1,0 +1,12 @@
+{
+  "run_id": "task_036__blackboard_workspace__72aafa9c",
+  "task_id": "task_036",
+  "architecture_condition": "blackboard_workspace",
+  "output": {
+    "capital": "Canberra",
+    "explanation": "The capital of Australia is Canberra, as determined by looking up the countries table."
+  },
+  "error": null,
+  "error_type": null,
+  "model_provider": "gemini"
+}

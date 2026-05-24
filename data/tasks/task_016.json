@@ -1,0 +1,41 @@
+{
+  "task_id": "task_016",
+  "task_class": "single_step_calculation",
+  "difficulty": 2,
+  "task_objective": "Calculate compound interest for 10000 USD at 3.2% for 2 years.",
+  "permitted_tools": [
+    "calculator"
+  ],
+  "required_tools": [
+    "calculator"
+  ],
+  "forbidden_tools": [],
+  "success_criteria": "Final amount 10660.56; interest 660.56.",
+  "output_schema": {
+    "type": "object",
+    "required": [
+      "final_amount",
+      "interest_earned",
+      "explanation"
+    ],
+    "properties": {
+      "final_amount": {
+        "type": "number"
+      },
+      "interest_earned": {
+        "type": "number"
+      },
+      "explanation": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  },
+  "timeout_seconds": 90,
+  "max_turns": 8,
+  "rubric": {
+    "correctness": "Expected fields match deterministic expected values.",
+    "tool_use": "Required deterministic tools are used.",
+    "explanation": "Answer cites the relevant evidence or operation."
+  }
+}

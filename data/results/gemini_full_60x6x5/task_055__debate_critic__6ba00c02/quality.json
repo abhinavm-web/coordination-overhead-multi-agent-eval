@@ -1,0 +1,15 @@
+{
+  "run_id": "task_055__debate_critic__6ba00c02",
+  "task_id": "task_055",
+  "architecture_condition": "debate_critic",
+  "quality_score": 0.6,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.0,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "finding: expected 'monitor stock is below reorder level', got 'The monitor is significantly below its reorder level.'",
+    "recommendation: expected 'replenish monitor inventory', got 'Replenish the monitor immediately to bring its stock above the reorder level.'"
+  ]
+}

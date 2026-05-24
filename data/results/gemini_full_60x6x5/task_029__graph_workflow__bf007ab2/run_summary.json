@@ -1,0 +1,12 @@
+{
+  "run_id": "task_029__graph_workflow__bf007ab2",
+  "task_id": "task_029",
+  "architecture_condition": "graph_workflow",
+  "output": {
+    "capital": "Cairo",
+    "explanation": "The capital of Egypt is Cairo, as determined from the countries table lookup."
+  },
+  "error": null,
+  "error_type": null,
+  "model_provider": "gemini"
+}

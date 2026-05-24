@@ -1,0 +1,15 @@
+{
+  "run_id": "task_013__graph_workflow__5e4c3f6d",
+  "task_id": "task_013",
+  "architecture_condition": "graph_workflow",
+  "quality_score": 0.6,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.0,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "finding: expected 'monitor stock is below reorder level', got 'The `monitor` item (SKU B2) has a current stock level of 3, which is below its `reorder` level of 6, as identified from `inventory.csv`.'",
+    "recommendation: expected 'replenish monitor inventory', got 'Replenish `monitor` stock immediately to bring it above its `reorder` level. A minimum of 3 units should be ordered to reach the reorder level.'"
+  ]
+}

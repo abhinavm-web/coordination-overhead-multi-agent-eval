@@ -1,0 +1,12 @@
+{
+  "run_id": "task_029__single_agent__240407a2",
+  "task_id": "task_029",
+  "architecture_condition": "single_agent",
+  "output": {
+    "capital": "Cairo",
+    "explanation": "The capital of Egypt was looked up in the countries table and found to be Cairo."
+  },
+  "error": null,
+  "error_type": null,
+  "model_provider": "gemini"
+}

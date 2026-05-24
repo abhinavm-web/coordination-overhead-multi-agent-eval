@@ -1,0 +1,15 @@
+{
+  "run_id": "task_027__blackboard_workspace__da617e56",
+  "task_id": "task_027",
+  "architecture_condition": "blackboard_workspace",
+  "quality_score": 0.6,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.0,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "finding: expected 'monitor stock is below reorder level', got 'The monitor is the highest-priority item for replenishment.'",
+    "recommendation: expected 'replenish monitor inventory', got 'Initiate an immediate replenishment order for monitors.'"
+  ]
+}

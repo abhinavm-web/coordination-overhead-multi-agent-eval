@@ -1,0 +1,27 @@
+{
+  "task_id": "task_001",
+  "task_class": "single_step_calculation",
+  "difficulty": 1,
+  "task_objective": "Calculate compound interest for a principal of 10000 USD at 5 percent annually for 3 years. Return final amount and interest earned.",
+  "permitted_tools": ["calculator"],
+  "required_tools": ["calculator"],
+  "forbidden_tools": [],
+  "success_criteria": "Final amount is 11576.25 and interest earned is 1576.25 within 0.01.",
+  "output_schema": {
+    "type": "object",
+    "required": ["final_amount", "interest_earned", "explanation"],
+    "properties": {
+      "final_amount": {"type": "number"},
+      "interest_earned": {"type": "number"},
+      "explanation": {"type": "string"}
+    },
+    "additionalProperties": false
+  },
+  "timeout_seconds": 60,
+  "max_turns": 5,
+  "rubric": {
+    "correctness": "Numeric values match expected values within tolerance.",
+    "tool_use": "Calculator tool is used.",
+    "explanation": "Compound interest formula is stated or clearly implied."
+  }
+}

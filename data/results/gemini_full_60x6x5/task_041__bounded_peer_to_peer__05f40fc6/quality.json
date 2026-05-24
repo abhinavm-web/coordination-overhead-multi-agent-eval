@@ -1,0 +1,15 @@
+{
+  "run_id": "task_041__bounded_peer_to_peer__05f40fc6",
+  "task_id": "task_041",
+  "architecture_condition": "bounded_peer_to_peer",
+  "quality_score": 0.6,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.0,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "finding: expected 'monitor stock is below reorder level', got 'The monitor is the highest-priority replenishment finding, as its stock level of 3 is below the reorder level of 6 according to the `inventory.csv`.'",
+    "recommendation: expected 'replenish monitor inventory', got 'Replenish the monitor stock to bring it above the reorder level.'"
+  ]
+}

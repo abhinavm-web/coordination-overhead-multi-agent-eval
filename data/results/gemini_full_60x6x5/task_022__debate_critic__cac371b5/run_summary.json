@@ -1,0 +1,12 @@
+{
+  "run_id": "task_022__debate_critic__cac371b5",
+  "task_id": "task_022",
+  "architecture_condition": "debate_critic",
+  "output": {
+    "capital": "Brasilia",
+    "explanation": "The capital of Brazil is Brasilia, as determined by looking up the country in the countries table."
+  },
+  "error": null,
+  "error_type": null,
+  "model_provider": "gemini"
+}

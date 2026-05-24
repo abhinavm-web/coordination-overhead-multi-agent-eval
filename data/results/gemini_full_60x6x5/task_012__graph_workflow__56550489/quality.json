@@ -1,0 +1,15 @@
+{
+  "run_id": "task_012__graph_workflow__56550489",
+  "task_id": "task_012",
+  "architecture_condition": "graph_workflow",
+  "quality_score": 0.7667,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.5,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 0.6667,
+  "errors": [
+    "summary: expected 'Average daily revenue is 1391.0 across 5 days.', got 'The average daily revenue for sales_q1.csv was calculated to be 1391.0.'",
+    "Missing evidence: 5"
+  ]
+}

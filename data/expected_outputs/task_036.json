@@ -1,0 +1,16 @@
+{
+  "task_id": "task_036",
+  "operation_type": "lookup",
+  "lookup_table": "countries",
+  "lookup_key": "Australia",
+  "expected_values": {
+    "capital": {
+      "value": "Canberra"
+    }
+  },
+  "required_evidence": [
+    "Australia",
+    "Canberra"
+  ],
+  "explanation_template": "The countries table maps Australia to {capital}."
+}

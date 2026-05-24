@@ -1,0 +1,16 @@
+{
+  "task_id": "task_008",
+  "operation_type": "lookup",
+  "lookup_table": "countries",
+  "lookup_key": "Mexico",
+  "expected_values": {
+    "capital": {
+      "value": "Mexico City"
+    }
+  },
+  "required_evidence": [
+    "Mexico",
+    "Mexico City"
+  ],
+  "explanation_template": "The countries table maps Mexico to {capital}."
+}

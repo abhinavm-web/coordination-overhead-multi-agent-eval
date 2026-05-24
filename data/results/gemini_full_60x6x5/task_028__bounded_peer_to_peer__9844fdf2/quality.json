@@ -1,0 +1,14 @@
+{
+  "run_id": "task_028__bounded_peer_to_peer__9844fdf2",
+  "task_id": "task_028",
+  "architecture_condition": "bounded_peer_to_peer",
+  "quality_score": 0.95,
+  "schema_valid": 1.0,
+  "answer_correctness": 1.0,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 0.5,
+  "errors": [
+    "Missing evidence: 128"
+  ]
+}

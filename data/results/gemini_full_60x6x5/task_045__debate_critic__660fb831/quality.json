@@ -1,0 +1,14 @@
+{
+  "run_id": "task_045__debate_critic__660fb831",
+  "task_id": "task_045",
+  "architecture_condition": "debate_critic",
+  "quality_score": 0.9667,
+  "schema_valid": 1.0,
+  "answer_correctness": 1.0,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 0.6667,
+  "errors": [
+    "Missing evidence: USD_to_EUR"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "run_id": "task_015__single_agent__a82d7020",
+  "task_id": "task_015",
+  "architecture_condition": "single_agent",
+  "output": {
+    "capital": "New Delhi",
+    "explanation": "The capital of India was successfully looked up and identified as New Delhi."
+  },
+  "error": null,
+  "error_type": null,
+  "model_provider": "gemini"
+}

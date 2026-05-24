@@ -1,0 +1,15 @@
+{
+  "run_id": "task_027__blackboard_workspace__b696f1b6",
+  "task_id": "task_027",
+  "architecture_condition": "blackboard_workspace",
+  "quality_score": 0.6,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.0,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "finding: expected 'monitor stock is below reorder level', got 'The `monitor` stock is critically low, with 3 units remaining, which is below its `reorder` level of 6 units.'",
+    "recommendation: expected 'replenish monitor inventory', got 'Prioritize the replenishment of `monitor` stock immediately to bring it above the `reorder` level.'"
+  ]
+}

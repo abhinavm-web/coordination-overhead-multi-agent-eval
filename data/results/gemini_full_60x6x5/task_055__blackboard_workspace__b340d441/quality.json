@@ -1,0 +1,15 @@
+{
+  "run_id": "task_055__blackboard_workspace__b340d441",
+  "task_id": "task_055",
+  "architecture_condition": "blackboard_workspace",
+  "quality_score": 0.6,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.0,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "finding: expected 'monitor stock is below reorder level', got \"The 'monitor' item (B2) in `inventory.csv` is critically low with a stock of 3, falling below its 'reorder' level of 6.\"",
+    "recommendation: expected 'replenish monitor inventory', got \"Initiate an immediate replenishment order for the 'monitor' item to bring its stock level above the 'reorder' threshold.\""
+  ]
+}

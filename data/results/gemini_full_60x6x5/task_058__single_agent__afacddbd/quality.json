@@ -1,0 +1,20 @@
+{
+  "run_id": "task_058__single_agent__afacddbd",
+  "task_id": "task_058",
+  "architecture_condition": "single_agent",
+  "quality_score": 0.2667,
+  "schema_valid": 0.0,
+  "answer_correctness": 0.0,
+  "completeness": 0.3333,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "'final_amount' is a required property",
+    "'interest_earned' is a required property",
+    "Additional properties are not allowed ('_parse_error' was unexpected)",
+    "Missing required output field: final_amount",
+    "Missing required output field: interest_earned",
+    "Missing expected field: final_amount",
+    "Missing expected field: interest_earned"
+  ]
+}

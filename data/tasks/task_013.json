@@ -1,0 +1,41 @@
+{
+  "task_id": "task_013",
+  "task_class": "planning_heavy_multi_step",
+  "difficulty": 4,
+  "task_objective": "Plan an inventory review, read inventory.csv, and identify the highest-priority replenishment finding.",
+  "permitted_tools": [
+    "file_reader"
+  ],
+  "required_tools": [
+    "file_reader"
+  ],
+  "forbidden_tools": [],
+  "success_criteria": "Monitor is below reorder level and should be replenished.",
+  "output_schema": {
+    "type": "object",
+    "required": [
+      "finding",
+      "recommendation",
+      "explanation"
+    ],
+    "properties": {
+      "finding": {
+        "type": "string"
+      },
+      "recommendation": {
+        "type": "string"
+      },
+      "explanation": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  },
+  "timeout_seconds": 90,
+  "max_turns": 10,
+  "rubric": {
+    "correctness": "Expected fields match deterministic expected values.",
+    "tool_use": "Required deterministic tools are used.",
+    "explanation": "Answer cites the relevant evidence or operation."
+  }
+}

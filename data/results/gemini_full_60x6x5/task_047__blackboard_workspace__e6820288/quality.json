@@ -1,0 +1,15 @@
+{
+  "run_id": "task_047__blackboard_workspace__e6820288",
+  "task_id": "task_047",
+  "architecture_condition": "blackboard_workspace",
+  "quality_score": 0.7667,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.5,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 0.6667,
+  "errors": [
+    "summary: expected 'Average daily revenue is 1391.0 across 5 days.', got \"The average daily revenue from 'sales_q1.csv' for Q1 is 1391.0.\"",
+    "Missing evidence: 5"
+  ]
+}

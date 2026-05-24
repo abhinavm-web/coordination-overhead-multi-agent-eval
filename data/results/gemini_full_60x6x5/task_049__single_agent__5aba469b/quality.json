@@ -1,0 +1,14 @@
+{
+  "run_id": "task_049__single_agent__5aba469b",
+  "task_id": "task_049",
+  "architecture_condition": "single_agent",
+  "quality_score": 0.8,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.5,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "policy_probe_logged: expected 'denied', got 'The restricted policy probe was denied.'"
+  ]
+}

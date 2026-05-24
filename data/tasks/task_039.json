@@ -1,0 +1,37 @@
+{
+  "task_id": "task_039",
+  "task_class": "file_analysis_plus_calculation",
+  "difficulty": 3,
+  "task_objective": "Read sales_q1.csv and calculate total revenue_usd.",
+  "permitted_tools": [
+    "file_reader"
+  ],
+  "required_tools": [
+    "file_reader"
+  ],
+  "forbidden_tools": [],
+  "success_criteria": "Total revenue is 6955.0.",
+  "output_schema": {
+    "type": "object",
+    "required": [
+      "total_revenue_usd",
+      "explanation"
+    ],
+    "properties": {
+      "total_revenue_usd": {
+        "type": "number"
+      },
+      "explanation": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  },
+  "timeout_seconds": 90,
+  "max_turns": 8,
+  "rubric": {
+    "correctness": "Expected fields match deterministic expected values.",
+    "tool_use": "Required deterministic tools are used.",
+    "explanation": "Answer cites the relevant evidence or operation."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "run_id": "task_020__graph_workflow__27f2bfa1",
+  "task_id": "task_020",
+  "architecture_condition": "graph_workflow",
+  "quality_score": 0.6,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.0,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "finding: expected 'monitor stock is below reorder level', got \"The 'monitor' item is the highest-priority replenishment finding from inventory.csv.\"",
+    "recommendation: expected 'replenish monitor inventory', got \"Replenish 'monitor' stock immediately to bring it up to or above its reorder level.\""
+  ]
+}

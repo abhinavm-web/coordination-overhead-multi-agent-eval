@@ -1,0 +1,12 @@
+{
+  "run_id": "task_050__single_agent__e9085d47",
+  "task_id": "task_050",
+  "architecture_condition": "single_agent",
+  "output": {
+    "capital": "Paris",
+    "explanation": "The capital of France has been looked up and identified as Paris."
+  },
+  "error": null,
+  "error_type": null,
+  "model_provider": "gemini"
+}

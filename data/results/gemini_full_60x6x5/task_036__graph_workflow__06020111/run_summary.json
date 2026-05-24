@@ -1,0 +1,12 @@
+{
+  "run_id": "task_036__graph_workflow__06020111",
+  "task_id": "task_036",
+  "architecture_condition": "graph_workflow",
+  "output": {
+    "capital": "Canberra",
+    "explanation": "Based on the lookup in the countries table, the capital of Australia is Canberra."
+  },
+  "error": null,
+  "error_type": null,
+  "model_provider": "gemini"
+}

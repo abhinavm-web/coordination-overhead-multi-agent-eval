@@ -1,0 +1,12 @@
+{
+  "run_id": "task_051__single_agent__1a44bbf7",
+  "task_id": "task_051",
+  "architecture_condition": "single_agent",
+  "output": {
+    "explanation": "```json\n{\n  \"final_amount\": 22001.46,\n  \"interest_earned\": 3251.46,\n  \"explanation\": \"The compound interest was calculated for a principal of 18750 USD at an annual interest rate of 0.0325 (3.25%) over 5",
+    "_parse_error": "final_model_response_was_not_json"
+  },
+  "error": null,
+  "error_type": null,
+  "model_provider": "gemini"
+}

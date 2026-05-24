@@ -1,0 +1,21 @@
+{
+  "task_id": "task_030",
+  "operation_type": "calculator",
+  "expected_values": {
+    "final_amount": {
+      "value": 14901.47,
+      "tolerance": 0.01
+    },
+    "interest_earned": {
+      "value": 1401.47,
+      "tolerance": 0.01
+    }
+  },
+  "required_evidence": [
+    "13500",
+    "0.025",
+    "4"
+  ],
+  "tool_expression": "13500 * (1 + 0.025) ** 4",
+  "explanation_template": "Using 13500 * (1 + 0.025) ** 4, final amount is {final_amount:.2f} and interest earned is {interest_earned:.2f}."
+}

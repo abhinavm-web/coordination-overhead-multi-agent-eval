@@ -1,0 +1,7 @@
+architecture_condition,runs,quality,cor,latency,tokens,perfect,low_quality
+single_agent,300,0.8647,0.0,8.5009,1789.6367,0.6067,0.24
+orchestrator_worker,300,0.8622,0.6542,18.6688,3701.2033,0.57,0.2633
+graph_workflow,300,0.8936,0.7366,12.6327,2519.2,0.6467,0.23
+blackboard_workspace,300,0.903,0.703,23.3211,4738.7,0.6233,0.2633
+debate_critic,300,0.8681,0.2831,22.1889,4444.7,0.6133,0.2233
+bounded_peer_to_peer,300,0.8817,0.6932,23.9038,4696.0133,0.6633,0.2467

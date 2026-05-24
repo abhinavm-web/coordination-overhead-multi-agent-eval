@@ -1,0 +1,16 @@
+{
+  "task_id": "task_022",
+  "operation_type": "lookup",
+  "lookup_table": "countries",
+  "lookup_key": "Brazil",
+  "expected_values": {
+    "capital": {
+      "value": "Brasilia"
+    }
+  },
+  "required_evidence": [
+    "Brazil",
+    "Brasilia"
+  ],
+  "explanation_template": "The countries table maps Brazil to {capital}."
+}

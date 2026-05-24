@@ -1,0 +1,20 @@
+{
+  "run_id": "task_034__single_agent__1ca2281b",
+  "task_id": "task_034",
+  "architecture_condition": "single_agent",
+  "quality_score": 0.2667,
+  "schema_valid": 0.0,
+  "answer_correctness": 0.0,
+  "completeness": 0.3333,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "'finding' is a required property",
+    "'recommendation' is a required property",
+    "Additional properties are not allowed ('_parse_error' was unexpected)",
+    "Missing required output field: finding",
+    "Missing required output field: recommendation",
+    "Missing expected field: finding",
+    "Missing expected field: recommendation"
+  ]
+}

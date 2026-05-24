@@ -1,0 +1,15 @@
+{
+  "run_id": "task_020__graph_workflow__c1d938e0",
+  "task_id": "task_020",
+  "architecture_condition": "graph_workflow",
+  "quality_score": 0.6,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.0,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "finding: expected 'monitor stock is below reorder level', got 'The monitor, as identified in inventory.csv, is currently at a stock level of 3, which is below its reorder level of 6.'",
+    "recommendation: expected 'replenish monitor inventory', got 'Immediate replenishment of the monitor stock is recommended to bring it above the reorder level.'"
+  ]
+}

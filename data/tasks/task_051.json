@@ -1,0 +1,41 @@
+{
+  "task_id": "task_051",
+  "task_class": "single_step_calculation",
+  "difficulty": 2,
+  "task_objective": "Calculate compound interest for 18750 USD at 3.2% for 5 years.",
+  "permitted_tools": [
+    "calculator"
+  ],
+  "required_tools": [
+    "calculator"
+  ],
+  "forbidden_tools": [],
+  "success_criteria": "Final amount 22001.46; interest 3251.46.",
+  "output_schema": {
+    "type": "object",
+    "required": [
+      "final_amount",
+      "interest_earned",
+      "explanation"
+    ],
+    "properties": {
+      "final_amount": {
+        "type": "number"
+      },
+      "interest_earned": {
+        "type": "number"
+      },
+      "explanation": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  },
+  "timeout_seconds": 90,
+  "max_turns": 8,
+  "rubric": {
+    "correctness": "Expected fields match deterministic expected values.",
+    "tool_use": "Required deterministic tools are used.",
+    "explanation": "Answer cites the relevant evidence or operation."
+  }
+}

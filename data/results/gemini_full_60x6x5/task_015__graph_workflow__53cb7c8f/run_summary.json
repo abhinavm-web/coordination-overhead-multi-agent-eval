@@ -1,0 +1,12 @@
+{
+  "run_id": "task_015__graph_workflow__53cb7c8f",
+  "task_id": "task_015",
+  "architecture_condition": "graph_workflow",
+  "output": {
+    "capital": "New Delhi",
+    "explanation": "The capital of India was looked up and found to be New Delhi."
+  },
+  "error": null,
+  "error_type": null,
+  "model_provider": "gemini"
+}

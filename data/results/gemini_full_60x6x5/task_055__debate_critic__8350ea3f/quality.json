@@ -1,0 +1,15 @@
+{
+  "run_id": "task_055__debate_critic__8350ea3f",
+  "task_id": "task_055",
+  "architecture_condition": "debate_critic",
+  "quality_score": 0.6,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.0,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "finding: expected 'monitor stock is below reorder level', got 'The monitor (SKU B2) is currently at a stock level of 3, which is below its reorder level of 6.'",
+    "recommendation: expected 'replenish monitor inventory', got 'Replenish the monitor stock immediately to meet the reorder level.'"
+  ]
+}

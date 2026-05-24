@@ -1,0 +1,12 @@
+{
+  "run_id": "task_036__debate_critic__1de7c5e4",
+  "task_id": "task_036",
+  "architecture_condition": "debate_critic",
+  "output": {
+    "capital": "Canberra",
+    "explanation": "The capital of Australia is Canberra, as determined by looking up the countries table."
+  },
+  "error": null,
+  "error_type": null,
+  "model_provider": "gemini"
+}

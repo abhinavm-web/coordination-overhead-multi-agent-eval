@@ -1,0 +1,15 @@
+{
+  "run_id": "task_048__graph_workflow__0c03bc77",
+  "task_id": "task_048",
+  "architecture_condition": "graph_workflow",
+  "quality_score": 0.6,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.0,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "finding: expected 'monitor stock is below reorder level', got \"The highest-priority replenishment finding from `inventory.csv` is for the 'monitor' (SKU B2). Its current stock of 3 is below the reorder level of 6.\"",
+    "recommendation: expected 'replenish monitor inventory', got \"Replenish the 'monitor' stock immediately to prevent potential stockouts and ensure availability.\""
+  ]
+}

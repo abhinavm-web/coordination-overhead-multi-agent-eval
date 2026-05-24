@@ -1,0 +1,19 @@
+{
+  "task_id": "task_013",
+  "operation_type": "synthesis",
+  "file_name": "inventory.csv",
+  "expected_values": {
+    "finding": {
+      "value": "monitor stock is below reorder level"
+    },
+    "recommendation": {
+      "value": "replenish monitor inventory"
+    }
+  },
+  "required_evidence": [
+    "inventory.csv",
+    "monitor",
+    "reorder"
+  ],
+  "explanation_template": "The inventory evidence shows {finding}; recommendation: {recommendation}."
+}

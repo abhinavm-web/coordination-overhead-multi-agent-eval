@@ -1,0 +1,14 @@
+{
+  "run_id": "task_035__bounded_peer_to_peer__255fd004",
+  "task_id": "task_035",
+  "architecture_condition": "bounded_peer_to_peer",
+  "quality_score": 0.8,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.5,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "final_amount: expected 270.0, got 135"
+  ]
+}

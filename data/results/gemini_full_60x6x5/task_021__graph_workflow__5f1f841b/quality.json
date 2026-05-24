@@ -1,0 +1,12 @@
+{
+  "run_id": "task_021__graph_workflow__5f1f841b",
+  "task_id": "task_021",
+  "architecture_condition": "graph_workflow",
+  "quality_score": 1.0,
+  "schema_valid": 1.0,
+  "answer_correctness": 1.0,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": []
+}

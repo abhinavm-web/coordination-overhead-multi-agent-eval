@@ -1,0 +1,15 @@
+{
+  "run_id": "task_041__orchestrator_worker__077f5d40",
+  "task_id": "task_041",
+  "architecture_condition": "orchestrator_worker",
+  "quality_score": 0.6,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.0,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "finding: expected 'monitor stock is below reorder level', got 'Monitor (SKU B2) stock is critically low and below its reorder level.'",
+    "recommendation: expected 'replenish monitor inventory', got 'Replenish monitor stock immediately to meet or exceed the reorder level of 6 units.'"
+  ]
+}

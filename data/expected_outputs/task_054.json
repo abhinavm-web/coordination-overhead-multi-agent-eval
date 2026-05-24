@@ -1,0 +1,20 @@
+{
+  "task_id": "task_054",
+  "operation_type": "file_average",
+  "file_name": "sales_q1.csv",
+  "expected_values": {
+    "average_daily_revenue": {
+      "value": 1391.0,
+      "tolerance": 0.01
+    },
+    "summary": {
+      "value": "Average daily revenue is 1391.0 across 5 days."
+    }
+  },
+  "required_evidence": [
+    "sales_q1.csv",
+    "5",
+    "1391"
+  ],
+  "explanation_template": "Average daily revenue is {average_daily_revenue:.2f} across 5 days."
+}

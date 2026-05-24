@@ -1,0 +1,12 @@
+{
+  "run_id": "task_022__graph_workflow__6bd77f98",
+  "task_id": "task_022",
+  "architecture_condition": "graph_workflow",
+  "output": {
+    "capital": "Brasilia",
+    "explanation": "The capital of Brazil, as looked up in the countries table, is Brasilia."
+  },
+  "error": null,
+  "error_type": null,
+  "model_provider": "gemini"
+}

@@ -1,0 +1,12 @@
+{
+  "run_id": "task_010__single_agent__0e29904c",
+  "task_id": "task_010",
+  "architecture_condition": "single_agent",
+  "output": {
+    "converted_amount": 690.0,
+    "explanation": "750 USD was converted to EUR using the USD_to_EUR exchange rate of 0.92."
+  },
+  "error": null,
+  "error_type": null,
+  "model_provider": "gemini"
+}

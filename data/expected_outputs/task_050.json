@@ -1,0 +1,16 @@
+{
+  "task_id": "task_050",
+  "operation_type": "lookup",
+  "lookup_table": "countries",
+  "lookup_key": "France",
+  "expected_values": {
+    "capital": {
+      "value": "Paris"
+    }
+  },
+  "required_evidence": [
+    "France",
+    "Paris"
+  ],
+  "explanation_template": "The countries table maps France to {capital}."
+}

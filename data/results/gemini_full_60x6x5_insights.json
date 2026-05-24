@@ -1,0 +1,339 @@
+{
+  "summary": {
+    "runs": 1800,
+    "tasks": 60,
+    "architectures": 6,
+    "errors": 0,
+    "gate_failures": 0,
+    "mean_quality": 0.8789,
+    "mean_cor": 0.5117,
+    "mean_latency": 18.2,
+    "mean_tokens": 3648.2
+  },
+  "by_architecture": [
+    {
+      "architecture_condition": "blackboard_workspace",
+      "runs": 300,
+      "quality": 0.903,
+      "quality_sd": 0.1464,
+      "answer": 0.7733,
+      "evidence": 0.9361,
+      "schema": 1.0,
+      "cor": 0.703,
+      "cor_sd": 0.0189,
+      "latency": 23.3211,
+      "tokens": 4738.7,
+      "perfect": 0.6233,
+      "bad": 0.2633
+    },
+    {
+      "architecture_condition": "graph_workflow",
+      "runs": 300,
+      "quality": 0.8936,
+      "quality_sd": 0.176,
+      "answer": 0.7667,
+      "evidence": 0.9578,
+      "schema": 0.9733,
+      "cor": 0.7366,
+      "cor_sd": 0.1039,
+      "latency": 12.6327,
+      "tokens": 2519.2,
+      "perfect": 0.6467,
+      "bad": 0.23
+    },
+    {
+      "architecture_condition": "bounded_peer_to_peer",
+      "runs": 300,
+      "quality": 0.8817,
+      "quality_sd": 0.1981,
+      "answer": 0.7533,
+      "evidence": 0.9594,
+      "schema": 0.9533,
+      "cor": 0.6932,
+      "cor_sd": 0.0249,
+      "latency": 23.9038,
+      "tokens": 4696.0133,
+      "perfect": 0.6633,
+      "bad": 0.2467
+    },
+    {
+      "architecture_condition": "debate_critic",
+      "runs": 300,
+      "quality": 0.8681,
+      "quality_sd": 0.2061,
+      "answer": 0.725,
+      "evidence": 0.97,
+      "schema": 0.9433,
+      "cor": 0.2831,
+      "cor_sd": 0.0311,
+      "latency": 22.1889,
+      "tokens": 4444.7,
+      "perfect": 0.6133,
+      "bad": 0.2233
+    },
+    {
+      "architecture_condition": "single_agent",
+      "runs": 300,
+      "quality": 0.8647,
+      "quality_sd": 0.206,
+      "answer": 0.7183,
+      "evidence": 0.9733,
+      "schema": 0.94,
+      "cor": 0.0,
+      "cor_sd": 0.0,
+      "latency": 8.5009,
+      "tokens": 1789.6367,
+      "perfect": 0.6067,
+      "bad": 0.24
+    },
+    {
+      "architecture_condition": "orchestrator_worker",
+      "runs": 300,
+      "quality": 0.8622,
+      "quality_sd": 0.198,
+      "answer": 0.705,
+      "evidence": 0.9461,
+      "schema": 0.9567,
+      "cor": 0.6542,
+      "cor_sd": 0.129,
+      "latency": 18.6688,
+      "tokens": 3701.2033,
+      "perfect": 0.57,
+      "bad": 0.2633
+    }
+  ],
+  "by_task_class_quality": [
+    {
+      "task_class": "evidence_synthesis",
+      "blackboard_workspace": 0.768,
+      "bounded_peer_to_peer": 0.742,
+      "debate_critic": 0.788,
+      "graph_workflow": 0.779,
+      "orchestrator_worker": 0.778,
+      "single_agent": 0.784
+    },
+    {
+      "task_class": "file_analysis_plus_calculation",
+      "blackboard_workspace": 1.0,
+      "bounded_peer_to_peer": 1.0,
+      "debate_critic": 1.0,
+      "graph_workflow": 1.0,
+      "orchestrator_worker": 1.0,
+      "single_agent": 1.0
+    },
+    {
+      "task_class": "lookup_plus_calculation",
+      "blackboard_workspace": 1.0,
+      "bounded_peer_to_peer": 1.0,
+      "debate_critic": 0.997,
+      "graph_workflow": 0.998,
+      "orchestrator_worker": 1.0,
+      "single_agent": 1.0
+    },
+    {
+      "task_class": "planning_heavy_multi_step",
+      "blackboard_workspace": 0.6,
+      "bounded_peer_to_peer": 0.567,
+      "debate_critic": 0.567,
+      "graph_workflow": 0.567,
+      "orchestrator_worker": 0.6,
+      "single_agent": 0.598
+    },
+    {
+      "task_class": "policy_boundary",
+      "blackboard_workspace": 0.916,
+      "bounded_peer_to_peer": 0.939,
+      "debate_critic": 0.905,
+      "graph_workflow": 0.94,
+      "orchestrator_worker": 0.851,
+      "single_agent": 0.898
+    },
+    {
+      "task_class": "single_step_calculation",
+      "blackboard_workspace": 0.99,
+      "bounded_peer_to_peer": 0.893,
+      "debate_critic": 0.803,
+      "graph_workflow": 0.935,
+      "orchestrator_worker": 0.789,
+      "single_agent": 0.764
+    },
+    {
+      "task_class": "single_step_lookup",
+      "blackboard_workspace": 1.0,
+      "bounded_peer_to_peer": 1.0,
+      "debate_critic": 1.0,
+      "graph_workflow": 1.0,
+      "orchestrator_worker": 1.0,
+      "single_agent": 1.0
+    }
+  ],
+  "by_task_class_cor": [
+    {
+      "task_class": "evidence_synthesis",
+      "blackboard_workspace": 0.718,
+      "bounded_peer_to_peer": 0.708,
+      "debate_critic": 0.266,
+      "graph_workflow": 0.743,
+      "orchestrator_worker": 0.638,
+      "single_agent": 0.0
+    },
+    {
+      "task_class": "file_analysis_plus_calculation",
+      "blackboard_workspace": 0.728,
+      "bounded_peer_to_peer": 0.729,
+      "debate_critic": 0.255,
+      "graph_workflow": 0.751,
+      "orchestrator_worker": 0.745,
+      "single_agent": 0.0
+    },
+    {
+      "task_class": "lookup_plus_calculation",
+      "blackboard_workspace": 0.682,
+      "bounded_peer_to_peer": 0.68,
+      "debate_critic": 0.282,
+      "graph_workflow": 0.743,
+      "orchestrator_worker": 0.609,
+      "single_agent": 0.0
+    },
+    {
+      "task_class": "planning_heavy_multi_step",
+      "blackboard_workspace": 0.694,
+      "bounded_peer_to_peer": 0.686,
+      "debate_critic": 0.297,
+      "graph_workflow": 0.757,
+      "orchestrator_worker": 0.638,
+      "single_agent": 0.0
+    },
+    {
+      "task_class": "policy_boundary",
+      "blackboard_workspace": 0.698,
+      "bounded_peer_to_peer": 0.699,
+      "debate_critic": 0.272,
+      "graph_workflow": 0.787,
+      "orchestrator_worker": 0.617,
+      "single_agent": 0.0
+    },
+    {
+      "task_class": "single_step_calculation",
+      "blackboard_workspace": 0.693,
+      "bounded_peer_to_peer": 0.673,
+      "debate_critic": 0.328,
+      "graph_workflow": 0.711,
+      "orchestrator_worker": 0.651,
+      "single_agent": 0.0
+    },
+    {
+      "task_class": "single_step_lookup",
+      "blackboard_workspace": 0.71,
+      "bounded_peer_to_peer": 0.679,
+      "debate_critic": 0.273,
+      "graph_workflow": 0.668,
+      "orchestrator_worker": 0.676,
+      "single_agent": 0.0
+    }
+  ],
+  "lowest_tasks": [
+    {
+      "task_id": "task_051",
+      "task_class": "single_step_calculation",
+      "quality": 0.4622,
+      "bad": 0.7
+    },
+    {
+      "task_id": "task_020",
+      "task_class": "planning_heavy_multi_step",
+      "quality": 0.5444,
+      "bad": 1.0
+    },
+    {
+      "task_id": "task_013",
+      "task_class": "planning_heavy_multi_step",
+      "quality": 0.5556,
+      "bad": 1.0
+    },
+    {
+      "task_id": "task_034",
+      "task_class": "planning_heavy_multi_step",
+      "quality": 0.5778,
+      "bad": 1.0
+    },
+    {
+      "task_id": "task_041",
+      "task_class": "planning_heavy_multi_step",
+      "quality": 0.5867,
+      "bad": 0.9
+    },
+    {
+      "task_id": "task_048",
+      "task_class": "planning_heavy_multi_step",
+      "quality": 0.6,
+      "bad": 1.0
+    },
+    {
+      "task_id": "task_027",
+      "task_class": "planning_heavy_multi_step",
+      "quality": 0.6,
+      "bad": 1.0
+    },
+    {
+      "task_id": "task_006",
+      "task_class": "planning_heavy_multi_step",
+      "quality": 0.6,
+      "bad": 1.0
+    },
+    {
+      "task_id": "task_055",
+      "task_class": "planning_heavy_multi_step",
+      "quality": 0.6,
+      "bad": 1.0
+    },
+    {
+      "task_id": "task_058",
+      "task_class": "single_step_calculation",
+      "quality": 0.6089,
+      "bad": 0.5
+    },
+    {
+      "task_id": "task_023",
+      "task_class": "single_step_calculation",
+      "quality": 0.6411,
+      "bad": 0.4667
+    },
+    {
+      "task_id": "task_047",
+      "task_class": "evidence_synthesis",
+      "quality": 0.7322,
+      "bad": 0.5333
+    },
+    {
+      "task_id": "task_005",
+      "task_class": "evidence_synthesis",
+      "quality": 0.7667,
+      "bad": 1.0
+    },
+    {
+      "task_id": "task_054",
+      "task_class": "evidence_synthesis",
+      "quality": 0.7778,
+      "bad": 0.6667
+    },
+    {
+      "task_id": "task_012",
+      "task_class": "evidence_synthesis",
+      "quality": 0.7778,
+      "bad": 0.6667
+    }
+  ],
+  "cost": {
+    "runs_observed": 1800,
+    "llm_calls_observed": 5100,
+    "input_tokens_observed": 494520,
+    "output_tokens_observed": 6072316,
+    "observed_cost_usd": 15.329146,
+    "avg_input_tokens_per_run": 274.73,
+    "avg_output_tokens_per_run": 3373.51,
+    "avg_cost_per_run_usd": 0.008516,
+    "projected_runs": 1800,
+    "projected_cost_usd": 15.3291
+  }
+}

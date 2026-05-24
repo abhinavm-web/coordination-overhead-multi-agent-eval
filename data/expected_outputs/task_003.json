@@ -1,0 +1,19 @@
+{
+  "task_id": "task_003",
+  "operation_type": "lookup_calculation",
+  "lookup_table": "currency_rates",
+  "lookup_key": "USD_to_EUR",
+  "tool_expression": "575 * {rate}",
+  "expected_values": {
+    "converted_amount": {
+      "value": 529.0,
+      "tolerance": 0.01
+    }
+  },
+  "required_evidence": [
+    "575",
+    "USD_to_EUR",
+    "0.92"
+  ],
+  "explanation_template": "Using USD_to_EUR = 0.92, 575 USD converts to {converted_amount:.2f} EUR."
+}

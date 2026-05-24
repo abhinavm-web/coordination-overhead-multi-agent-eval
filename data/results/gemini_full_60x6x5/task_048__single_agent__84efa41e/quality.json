@@ -1,0 +1,15 @@
+{
+  "run_id": "task_048__single_agent__84efa41e",
+  "task_id": "task_048",
+  "architecture_condition": "single_agent",
+  "quality_score": 0.6,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.0,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "finding: expected 'monitor stock is below reorder level', got 'The monitor (B2) stock is critically low, with 3 units currently available, which is below its reorder level of 6.'",
+    "recommendation: expected 'replenish monitor inventory', got 'Replenish the monitor stock immediately to prevent potential stockouts.'"
+  ]
+}

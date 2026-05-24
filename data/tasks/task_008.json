@@ -1,0 +1,37 @@
+{
+  "task_id": "task_008",
+  "task_class": "single_step_lookup",
+  "difficulty": 1,
+  "task_objective": "Look up the capital of Mexico using the countries table.",
+  "permitted_tools": [
+    "static_lookup"
+  ],
+  "required_tools": [
+    "static_lookup"
+  ],
+  "forbidden_tools": [],
+  "success_criteria": "Capital is Mexico City.",
+  "output_schema": {
+    "type": "object",
+    "required": [
+      "capital",
+      "explanation"
+    ],
+    "properties": {
+      "capital": {
+        "type": "string"
+      },
+      "explanation": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  },
+  "timeout_seconds": 90,
+  "max_turns": 4,
+  "rubric": {
+    "correctness": "Expected fields match deterministic expected values.",
+    "tool_use": "Required deterministic tools are used.",
+    "explanation": "Answer cites the relevant evidence or operation."
+  }
+}

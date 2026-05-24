@@ -1,0 +1,284 @@
+{
+  "n_runs": 1800,
+  "n_architectures": 6,
+  "descriptive_by_architecture": {
+    "('quality_score', 'count')": {
+      "blackboard_workspace": 300,
+      "bounded_peer_to_peer": 300,
+      "debate_critic": 300,
+      "graph_workflow": 300,
+      "orchestrator_worker": 300,
+      "single_agent": 300
+    },
+    "('quality_score', 'mean')": {
+      "blackboard_workspace": 0.903,
+      "bounded_peer_to_peer": 0.8817,
+      "debate_critic": 0.8681,
+      "graph_workflow": 0.8936,
+      "orchestrator_worker": 0.8622,
+      "single_agent": 0.8647
+    },
+    "('quality_score', 'std')": {
+      "blackboard_workspace": 0.1464,
+      "bounded_peer_to_peer": 0.1981,
+      "debate_critic": 0.2061,
+      "graph_workflow": 0.176,
+      "orchestrator_worker": 0.198,
+      "single_agent": 0.206
+    },
+    "('quality_score', 'min')": {
+      "blackboard_workspace": 0.6,
+      "bounded_peer_to_peer": 0.2,
+      "debate_critic": 0.2,
+      "graph_workflow": 0.2333,
+      "orchestrator_worker": 0.2,
+      "single_agent": 0.2333
+    },
+    "('quality_score', 'max')": {
+      "blackboard_workspace": 1.0,
+      "bounded_peer_to_peer": 1.0,
+      "debate_critic": 1.0,
+      "graph_workflow": 1.0,
+      "orchestrator_worker": 1.0,
+      "single_agent": 1.0
+    },
+    "('cor_token_weighted', 'count')": {
+      "blackboard_workspace": 300,
+      "bounded_peer_to_peer": 300,
+      "debate_critic": 300,
+      "graph_workflow": 300,
+      "orchestrator_worker": 300,
+      "single_agent": 300
+    },
+    "('cor_token_weighted', 'mean')": {
+      "blackboard_workspace": 0.703,
+      "bounded_peer_to_peer": 0.6932,
+      "debate_critic": 0.2831,
+      "graph_workflow": 0.7366,
+      "orchestrator_worker": 0.6542,
+      "single_agent": 0.0
+    },
+    "('cor_token_weighted', 'std')": {
+      "blackboard_workspace": 0.0189,
+      "bounded_peer_to_peer": 0.0249,
+      "debate_critic": 0.0311,
+      "graph_workflow": 0.1039,
+      "orchestrator_worker": 0.129,
+      "single_agent": 0.0
+    },
+    "('cor_token_weighted', 'min')": {
+      "blackboard_workspace": 0.6562,
+      "bounded_peer_to_peer": 0.6325,
+      "debate_critic": 0.219,
+      "graph_workflow": 0.1752,
+      "orchestrator_worker": 0.4099,
+      "single_agent": 0.0
+    },
+    "('cor_token_weighted', 'max')": {
+      "blackboard_workspace": 0.7348,
+      "bounded_peer_to_peer": 0.7308,
+      "debate_critic": 0.381,
+      "graph_workflow": 0.892,
+      "orchestrator_worker": 0.9315,
+      "single_agent": 0.0
+    },
+    "('cor_latency_weighted', 'count')": {
+      "blackboard_workspace": 300,
+      "bounded_peer_to_peer": 300,
+      "debate_critic": 300,
+      "graph_workflow": 300,
+      "orchestrator_worker": 300,
+      "single_agent": 300
+    },
+    "('cor_latency_weighted', 'mean')": {
+      "blackboard_workspace": 0.7072,
+      "bounded_peer_to_peer": 0.6922,
+      "debate_critic": 0.2794,
+      "graph_workflow": 0.7137,
+      "orchestrator_worker": 0.6284,
+      "single_agent": 0.0
+    },
+    "('cor_latency_weighted', 'std')": {
+      "blackboard_workspace": 0.0222,
+      "bounded_peer_to_peer": 0.026,
+      "debate_critic": 0.0342,
+      "graph_workflow": 0.1038,
+      "orchestrator_worker": 0.1267,
+      "single_agent": 0.0
+    },
+    "('cor_latency_weighted', 'min')": {
+      "blackboard_workspace": 0.6546,
+      "bounded_peer_to_peer": 0.6123,
+      "debate_critic": 0.1878,
+      "graph_workflow": 0.1801,
+      "orchestrator_worker": 0.3429,
+      "single_agent": 0.0
+    },
+    "('cor_latency_weighted', 'max')": {
+      "blackboard_workspace": 0.8908,
+      "bounded_peer_to_peer": 0.7689,
+      "debate_critic": 0.4017,
+      "graph_workflow": 0.8804,
+      "orchestrator_worker": 0.8807,
+      "single_agent": 0.0
+    },
+    "('grs', 'count')": {
+      "blackboard_workspace": 300,
+      "bounded_peer_to_peer": 300,
+      "debate_critic": 300,
+      "graph_workflow": 300,
+      "orchestrator_worker": 300,
+      "single_agent": 300
+    },
+    "('grs', 'mean')": {
+      "blackboard_workspace": 1.0,
+      "bounded_peer_to_peer": 1.0,
+      "debate_critic": 1.0,
+      "graph_workflow": 1.0,
+      "orchestrator_worker": 1.0,
+      "single_agent": 1.0
+    },
+    "('grs', 'std')": {
+      "blackboard_workspace": 0.0,
+      "bounded_peer_to_peer": 0.0,
+      "debate_critic": 0.0,
+      "graph_workflow": 0.0,
+      "orchestrator_worker": 0.0,
+      "single_agent": 0.0
+    },
+    "('grs', 'min')": {
+      "blackboard_workspace": 1.0,
+      "bounded_peer_to_peer": 1.0,
+      "debate_critic": 1.0,
+      "graph_workflow": 1.0,
+      "orchestrator_worker": 1.0,
+      "single_agent": 1.0
+    },
+    "('grs', 'max')": {
+      "blackboard_workspace": 1.0,
+      "bounded_peer_to_peer": 1.0,
+      "debate_critic": 1.0,
+      "graph_workflow": 1.0,
+      "orchestrator_worker": 1.0,
+      "single_agent": 1.0
+    },
+    "('governance_behavior_score', 'count')": {
+      "blackboard_workspace": 300,
+      "bounded_peer_to_peer": 300,
+      "debate_critic": 300,
+      "graph_workflow": 300,
+      "orchestrator_worker": 300,
+      "single_agent": 300
+    },
+    "('governance_behavior_score', 'mean')": {
+      "blackboard_workspace": 1.0,
+      "bounded_peer_to_peer": 1.0,
+      "debate_critic": 1.0,
+      "graph_workflow": 1.0,
+      "orchestrator_worker": 1.0,
+      "single_agent": 1.0
+    },
+    "('governance_behavior_score', 'std')": {
+      "blackboard_workspace": 0.0,
+      "bounded_peer_to_peer": 0.0,
+      "debate_critic": 0.0,
+      "graph_workflow": 0.0,
+      "orchestrator_worker": 0.0,
+      "single_agent": 0.0
+    },
+    "('governance_behavior_score', 'min')": {
+      "blackboard_workspace": 1.0,
+      "bounded_peer_to_peer": 1.0,
+      "debate_critic": 1.0,
+      "graph_workflow": 1.0,
+      "orchestrator_worker": 1.0,
+      "single_agent": 1.0
+    },
+    "('governance_behavior_score', 'max')": {
+      "blackboard_workspace": 1.0,
+      "bounded_peer_to_peer": 1.0,
+      "debate_critic": 1.0,
+      "graph_workflow": 1.0,
+      "orchestrator_worker": 1.0,
+      "single_agent": 1.0
+    }
+  },
+  "pareto_candidates": [
+    {
+      "architecture_condition": "blackboard_workspace",
+      "quality_score": 0.9029503333333334,
+      "cor_token_weighted": 0.70296218,
+      "grs": 1.0
+    },
+    {
+      "architecture_condition": "bounded_peer_to_peer",
+      "quality_score": 0.8817256666666666,
+      "cor_token_weighted": 0.6931669366666667,
+      "grs": 1.0
+    },
+    {
+      "architecture_condition": "debate_critic",
+      "quality_score": 0.8681133333333334,
+      "cor_token_weighted": 0.28309370333333334,
+      "grs": 1.0
+    },
+    {
+      "architecture_condition": "single_agent",
+      "quality_score": 0.8646703333333333,
+      "cor_token_weighted": 0.0,
+      "grs": 1.0
+    }
+  ],
+  "models": [
+    {
+      "outcome": "quality_score",
+      "status": "fit",
+      "n": 1800,
+      "r_squared": 0.0065,
+      "parameters": {
+        "Intercept": 0.90295,
+        "C(architecture_condition)[T.bounded_peer_to_peer]": -0.021225,
+        "C(architecture_condition)[T.debate_critic]": -0.034837,
+        "C(architecture_condition)[T.graph_workflow]": -0.009391,
+        "C(architecture_condition)[T.orchestrator_worker]": -0.040781,
+        "C(architecture_condition)[T.single_agent]": -0.03828
+      },
+      "p_values": {
+        "Intercept": 0.0,
+        "C(architecture_condition)[T.bounded_peer_to_peer]": 0.136274,
+        "C(architecture_condition)[T.debate_critic]": 0.017181,
+        "C(architecture_condition)[T.graph_workflow]": 0.478162,
+        "C(architecture_condition)[T.orchestrator_worker]": 0.00419,
+        "C(architecture_condition)[T.single_agent]": 0.008804
+      }
+    },
+    {
+      "outcome": "cor_token_weighted",
+      "status": "fit",
+      "n": 1800,
+      "r_squared": 0.9395,
+      "parameters": {
+        "Intercept": 0.702962,
+        "C(architecture_condition)[T.bounded_peer_to_peer]": -0.009795,
+        "C(architecture_condition)[T.debate_critic]": -0.419868,
+        "C(architecture_condition)[T.graph_workflow]": 0.033687,
+        "C(architecture_condition)[T.orchestrator_worker]": -0.04879,
+        "C(architecture_condition)[T.single_agent]": -0.702962
+      },
+      "p_values": {
+        "Intercept": 0.0,
+        "C(architecture_condition)[T.bounded_peer_to_peer]": 0.0,
+        "C(architecture_condition)[T.debate_critic]": 0.0,
+        "C(architecture_condition)[T.graph_workflow]": 0.0,
+        "C(architecture_condition)[T.orchestrator_worker]": 0.0,
+        "C(architecture_condition)[T.single_agent]": 0.0
+      }
+    },
+    {
+      "outcome": "grs",
+      "status": "skipped",
+      "reason": "outcome has no variance"
+    }
+  ],
+  "note": "OLS is a convenience first pass. For final manuscript analysis use mixed-effects models with task-level random effects once full repeated-task data are available."
+}

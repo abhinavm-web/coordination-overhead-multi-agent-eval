@@ -1,0 +1,12 @@
+{
+  "run_id": "task_050__debate_critic__2410ccfb",
+  "task_id": "task_050",
+  "architecture_condition": "debate_critic",
+  "output": {
+    "capital": "Paris",
+    "explanation": "The capital of France is Paris, as looked up in the countries table."
+  },
+  "error": null,
+  "error_type": null,
+  "model_provider": "gemini"
+}

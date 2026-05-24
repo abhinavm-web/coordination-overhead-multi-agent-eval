@@ -1,0 +1,16 @@
+{
+  "task_id": "task_029",
+  "operation_type": "lookup",
+  "lookup_table": "countries",
+  "lookup_key": "Egypt",
+  "expected_values": {
+    "capital": {
+      "value": "Cairo"
+    }
+  },
+  "required_evidence": [
+    "Egypt",
+    "Cairo"
+  ],
+  "explanation_template": "The countries table maps Egypt to {capital}."
+}

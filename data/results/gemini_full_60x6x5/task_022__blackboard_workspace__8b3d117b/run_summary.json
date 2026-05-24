@@ -1,0 +1,12 @@
+{
+  "run_id": "task_022__blackboard_workspace__8b3d117b",
+  "task_id": "task_022",
+  "architecture_condition": "blackboard_workspace",
+  "output": {
+    "capital": "Brasilia",
+    "explanation": "The capital of Brazil is Brasilia, as looked up using the countries table."
+  },
+  "error": null,
+  "error_type": null,
+  "model_provider": "gemini"
+}

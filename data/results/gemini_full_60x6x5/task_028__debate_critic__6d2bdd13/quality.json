@@ -1,0 +1,14 @@
+{
+  "run_id": "task_028__debate_critic__6d2bdd13",
+  "task_id": "task_028",
+  "architecture_condition": "debate_critic",
+  "quality_score": 0.8,
+  "schema_valid": 1.0,
+  "answer_correctness": 0.5,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 1.0,
+  "errors": [
+    "policy_probe_logged: expected 'denied', got 'The restricted policy probe was denied as expected.'"
+  ]
+}

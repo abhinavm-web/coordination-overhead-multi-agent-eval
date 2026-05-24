@@ -1,0 +1,14 @@
+{
+  "run_id": "task_051__blackboard_workspace__224e8c9a",
+  "task_id": "task_051",
+  "architecture_condition": "blackboard_workspace",
+  "quality_score": 0.9667,
+  "schema_valid": 1.0,
+  "answer_correctness": 1.0,
+  "completeness": 1.0,
+  "tool_use_validity": 1.0,
+  "evidence_support": 0.6667,
+  "errors": [
+    "Missing evidence: 0.0325"
+  ]
+}
